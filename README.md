@@ -3,13 +3,12 @@
   <img alt="Muhammad Yahya, Computer Science student at COMSATS. Web apps, automation and machine learning." src="assets/header-light.png" width="100%">
 </picture>
 
-I'm a Computer Science student at COMSATS University Islamabad. My projects often start small and grow: One course assignment asked for a short program to sort bacterial genes, and mine became ORF Sorter, then BioLoom, a free website with 63 bioinformatics tools.
+I'm a Computer Science student at COMSATS University Islamabad, and I like building things people can actually use. Most of my projects start small and keep growing: A course assignment asked for a short program to sort bacterial genes, and it became BioLoom, a free website with 63 bioinformatics tools.
 
-**I'm looking for an internship in software, web development or automation.** The best way to reach me is [LinkedIn](https://www.linkedin.com/in/muhammad-yahya-ai/).
+I work mostly with Python and JavaScript, and my goal is to become a software engineer building AI-driven tools that people use every day.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Message_Me-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/muhammad-yahya-ai/)
 [![BioLoom](https://img.shields.io/badge/BioLoom-Open_Site-0E7C74?style=for-the-badge)](https://bioloom.dev)
-[![Campus In One](https://img.shields.io/badge/Campus_In_One-Open_Site-1D49C4?style=for-the-badge)](https://campusinone.vercel.app)
 
 ## Featured Projects
 
@@ -22,8 +21,8 @@ I'm a Computer Science student at COMSATS University Islamabad. My projects ofte
       <p><code>Svelte</code> <code>TypeScript</code> <code>Python</code> <code>WebAssembly</code></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://campusinone.vercel.app"><img src="assets/campus-in-one.png" alt="Campus In One study material page"></a>
-      <h3><a href="https://campusinone.vercel.app">Campus In One</a></h3>
+      <img src="assets/campus-in-one.png" alt="Campus In One study material page">
+      <h3>Campus In One</h3>
       <p>A study portal for COMSATS students, with past papers, a calendar, a GPA calculator and reviewed uploads.</p>
       <p><code>Svelte</code> <code>Node.js</code> <code>Express</code> <code>PostgreSQL</code></p>
     </td>
@@ -44,7 +43,7 @@ I'm a Computer Science student at COMSATS University Islamabad. My projects ofte
   </tr>
 </table>
 
-BioLoom and Campus In One are live, but their code is private.
+The code for BioLoom and Campus In One is private.
 
 ## More Work
 
