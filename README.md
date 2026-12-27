@@ -8,40 +8,50 @@ Computer Science student at COMSATS University Islamabad. I build web apps, auto
 
 **Languages**
 
-<img alt="Python" src="assets/badges/python.svg" height="28">
-<img alt="JavaScript" src="assets/badges/javascript.svg" height="28">
-<img alt="TypeScript" src="assets/badges/typescript.svg" height="28">
-<img alt="Java" src="assets/badges/java.svg" height="28">
-<img alt="C++" src="assets/badges/cpp.svg" height="28">
-<img alt="SQL" src="assets/badges/sql.svg" height="28">
-<img alt="HTML" src="assets/badges/html.svg" height="28">
-<img alt="CSS" src="assets/badges/css.svg" height="28">
+<p>
+  <img alt="Python" src="assets/badges/python.svg" height="28">
+  <img alt="JavaScript" src="assets/badges/javascript.svg" height="28">
+  <img alt="TypeScript" src="assets/badges/typescript.svg" height="28">
+  <img alt="Java" src="assets/badges/java.svg" height="28">
+  <img alt="C++" src="assets/badges/cpp.svg" height="28">
+  <img alt="SQL" src="assets/badges/sql.svg" height="28">
+  <img alt="HTML" src="assets/badges/html.svg" height="28">
+  <img alt="CSS" src="assets/badges/css.svg" height="28">
+</p>
 
 **Web**
 
-<img alt="Svelte" src="assets/badges/svelte.svg" height="28">
-<img alt="Node.js" src="assets/badges/nodejs.svg" height="28">
-<img alt="Express" src="assets/badges/express.svg" height="28">
-<img alt="WebAssembly" src="assets/badges/webassembly.svg" height="28">
+<p>
+  <img alt="Svelte" src="assets/badges/svelte.svg" height="28">
+  <img alt="Node.js" src="assets/badges/nodejs.svg" height="28">
+  <img alt="Express" src="assets/badges/express.svg" height="28">
+  <img alt="WebAssembly" src="assets/badges/webassembly.svg" height="28">
+</p>
 
 **Databases and Hosting**
 
-<img alt="PostgreSQL" src="assets/badges/postgresql.svg" height="28">
-<img alt="Supabase" src="assets/badges/supabase.svg" height="28">
-<img alt="Vercel" src="assets/badges/vercel.svg" height="28">
-<img alt="Cloudflare" src="assets/badges/cloudflare.svg" height="28">
+<p>
+  <img alt="PostgreSQL" src="assets/badges/postgresql.svg" height="28">
+  <img alt="Supabase" src="assets/badges/supabase.svg" height="28">
+  <img alt="Vercel" src="assets/badges/vercel.svg" height="28">
+  <img alt="Cloudflare" src="assets/badges/cloudflare.svg" height="28">
+</p>
 
 **Machine Learning**
 
-<img alt="LightGBM" src="assets/badges/lightgbm.svg" height="28">
-<img alt="CatBoost" src="assets/badges/catboost.svg" height="28">
-<img alt="Google Colab" src="assets/badges/google-colab.svg" height="28">
+<p>
+  <img alt="LightGBM" src="assets/badges/lightgbm.svg" height="28">
+  <img alt="CatBoost" src="assets/badges/catboost.svg" height="28">
+  <img alt="Google Colab" src="assets/badges/google-colab.svg" height="28">
+</p>
 
 **Tools**
 
-<img alt="Git" src="assets/badges/git.svg" height="28">
-<img alt="GitHub" src="assets/badges/github.svg" height="28">
-<img alt="Pygame" src="assets/badges/pygame.svg" height="28">
+<p>
+  <img alt="Git" src="assets/badges/git.svg" height="28">
+  <img alt="GitHub" src="assets/badges/github.svg" height="28">
+  <img alt="Pygame" src="assets/badges/pygame.svg" height="28">
+</p>
 
 ## 🚀 Projects
 
@@ -57,12 +67,13 @@ Computer Science student at COMSATS University Islamabad. I build web apps, auto
 
 ## 📊 GitHub Stats
 
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api?username=itzyahya17&show_icons=true&hide_rank=true&hide=stars,prs,issues&theme=github_dark">
   <img alt="GitHub stats" src="https://github-readme-stats.shion.dev/api?username=itzyahya17&show_icons=true&hide_rank=true&hide=stars,prs,issues&theme=default">
 </picture>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=itzyahya17&layout=compact&theme=github_dark">
   <img alt="Most used languages" src="https://github-readme-stats.shion.dev/api/top-langs/?username=itzyahya17&layout=compact&theme=default">
 </picture>
+</p>
