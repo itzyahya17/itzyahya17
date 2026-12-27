@@ -21,33 +21,33 @@ You can find me on [LinkedIn](https://www.linkedin.com/in/muhammad-yahya-ai/).
 **Languages**
 
 <p>
-  <img alt="Python" src="assets/skills/python.svg" width="84">
-  <img alt="JavaScript" src="assets/skills/javascript.svg" width="84">
-  <img alt="TypeScript" src="assets/skills/typescript.svg" width="84">
-  <img alt="Java" src="assets/skills/java.svg" width="84">
-  <img alt="C++" src="assets/skills/cplusplus.svg" width="84">
-  <img alt="HTML" src="assets/skills/html5.svg" width="84">
-  <img alt="CSS" src="assets/skills/css3.svg" width="84">
+  <img alt="Python" src="assets/skills/python.svg" width="76">
+  <img alt="JavaScript" src="assets/skills/javascript.svg" width="76">
+  <img alt="TypeScript" src="assets/skills/typescript.svg" width="76">
+  <img alt="Java" src="assets/skills/java.svg" width="76">
+  <img alt="C++" src="assets/skills/cplusplus.svg" width="76">
+  <img alt="HTML" src="assets/skills/html5.svg" width="76">
+  <img alt="CSS" src="assets/skills/css3.svg" width="76">
 </p>
 
 **Web and Databases**
 
 <p>
-  <img alt="Svelte" src="assets/skills/svelte.svg" width="84">
-  <img alt="Node.js" src="assets/skills/nodejs.svg" width="84">
-  <img alt="Express" src="assets/skills/express.svg" width="84">
-  <img alt="PostgreSQL" src="assets/skills/postgresql.svg" width="84">
-  <img alt="Supabase" src="assets/skills/supabase.svg" width="84">
+  <img alt="Svelte" src="assets/skills/svelte.svg" width="76">
+  <img alt="Node.js" src="assets/skills/nodejs.svg" width="76">
+  <img alt="Express" src="assets/skills/express.svg" width="76">
+  <img alt="PostgreSQL" src="assets/skills/postgresql.svg" width="76">
+  <img alt="Supabase" src="assets/skills/supabase.svg" width="76">
 </p>
 
 **Tools**
 
 <p>
-  <img alt="Git" src="assets/skills/git.svg" width="84">
-  <img alt="GitHub" src="assets/skills/github.svg" width="84">
-  <img alt="Vercel" src="assets/skills/vercel.svg" width="84">
-  <img alt="Cloudflare" src="assets/skills/cloudflare.svg" width="84">
-  <img alt="Colab" src="assets/skills/googlecolab.svg" width="84">
+  <img alt="Git" src="assets/skills/git.svg" width="76">
+  <img alt="GitHub" src="assets/skills/github.svg" width="76">
+  <img alt="Vercel" src="assets/skills/vercel.svg" width="76">
+  <img alt="Cloudflare" src="assets/skills/cloudflare.svg" width="76">
+  <img alt="Colab" src="assets/skills/googlecolab.svg" width="76">
 </p>
 
 For machine learning I use LightGBM and CatBoost, and I made my game with Pygame.
