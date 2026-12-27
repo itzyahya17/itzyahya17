@@ -67,13 +67,7 @@ Computer Science student at COMSATS University Islamabad. I build web apps, auto
 
 ## 📊 GitHub Stats
 
-<p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api?username=itzyahya17&show_icons=true&hide_rank=true&hide=stars,prs,issues&theme=github_dark">
-  <img alt="GitHub stats" src="https://github-readme-stats.shion.dev/api?username=itzyahya17&show_icons=true&hide_rank=true&hide=stars,prs,issues&theme=default">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=itzyahya17&layout=compact&langs_count=4&hide_border=true&theme=github_dark">
+  <img alt="Most used languages in my public repositories" src="https://github-readme-stats.shion.dev/api/top-langs/?username=itzyahya17&layout=compact&langs_count=4&hide_border=true&theme=default">
 </picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=itzyahya17&layout=compact&theme=github_dark">
-  <img alt="Most used languages" src="https://github-readme-stats.shion.dev/api/top-langs/?username=itzyahya17&layout=compact&theme=default">
-</picture>
-</p>
