@@ -1,60 +1,68 @@
+# Hi, I'm Muhammad Yahya 👋
+
+Computer Science student at COMSATS University Islamabad. I build web apps, automations and machine learning projects.
+
+<a href="https://www.linkedin.com/in/muhammad-yahya-ai/"><img alt="LinkedIn" src="assets/badges/linkedin.svg" height="28"></a>
+
+## 💻 Tech Stack
+
+**Languages**
+
+<img alt="Python" src="assets/badges/python.svg" height="28">
+<img alt="JavaScript" src="assets/badges/javascript.svg" height="28">
+<img alt="TypeScript" src="assets/badges/typescript.svg" height="28">
+<img alt="Java" src="assets/badges/java.svg" height="28">
+<img alt="C++" src="assets/badges/cpp.svg" height="28">
+<img alt="SQL" src="assets/badges/sql.svg" height="28">
+<img alt="HTML" src="assets/badges/html.svg" height="28">
+<img alt="CSS" src="assets/badges/css.svg" height="28">
+
+**Web**
+
+<img alt="Svelte" src="assets/badges/svelte.svg" height="28">
+<img alt="Node.js" src="assets/badges/nodejs.svg" height="28">
+<img alt="Express" src="assets/badges/express.svg" height="28">
+<img alt="WebAssembly" src="assets/badges/webassembly.svg" height="28">
+
+**Databases and Hosting**
+
+<img alt="PostgreSQL" src="assets/badges/postgresql.svg" height="28">
+<img alt="Supabase" src="assets/badges/supabase.svg" height="28">
+<img alt="Vercel" src="assets/badges/vercel.svg" height="28">
+<img alt="Cloudflare" src="assets/badges/cloudflare.svg" height="28">
+
+**Machine Learning**
+
+<img alt="LightGBM" src="assets/badges/lightgbm.svg" height="28">
+<img alt="CatBoost" src="assets/badges/catboost.svg" height="28">
+<img alt="Google Colab" src="assets/badges/google-colab.svg" height="28">
+
+**Tools**
+
+<img alt="Git" src="assets/badges/git.svg" height="28">
+<img alt="GitHub" src="assets/badges/github.svg" height="28">
+<img alt="Pygame" src="assets/badges/pygame.svg" height="28">
+
+## 🚀 Projects
+
+| Project | What It Does | Built With |
+| :-- | :-- | :-- |
+| **BioLoom** | 63 free bioinformatics tools in one place, for web and Windows | Svelte, TypeScript, Python |
+| **Campus In One** | Study portal for COMSATS students | Svelte, Node.js, PostgreSQL |
+| **[ORF Sorter](https://github.com/itzyahya17/ORF-Sorter)** | Sorts bacterial genes by start codon | Python, JavaScript |
+| **[Dynamic Email Hub](https://github.com/itzyahya17/dynamic-email-hub)** | Turns one template into a personalised draft for each university | JavaScript, HTML, CSS |
+| **[Space Invaders](https://github.com/itzyahya17/SpaceInvaders)** | 2D space shooter with 5 levels | Python, Pygame |
+| **Loan Default Prediction** | Raised ROC AUC from 0.669 to 0.766 in GCI World 2026 | Python, LightGBM, CatBoost |
+| **Customer Churn Prediction** | Finds which of about 100,000 telecom customers may leave | Python, LightGBM |
+
+## 📊 GitHub Stats
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
-  <img alt="Muhammad Yahya, Computer Science student at COMSATS. Web apps, automation and machine learning." src="assets/header-light.png" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api?username=itzyahya17&show_icons=true&hide_rank=true&hide=stars,prs,issues&theme=github_dark">
+  <img alt="GitHub stats" src="https://github-readme-stats.shion.dev/api?username=itzyahya17&show_icons=true&hide_rank=true&hide=stars,prs,issues&theme=default">
 </picture>
 
-I'm a Computer Science student at COMSATS University Islamabad, and I like building things people can actually use. Most of my projects start small and keep growing: A course assignment asked for a short program to sort bacterial genes, and it became BioLoom, a free website with 63 bioinformatics tools.
-
-I work mostly with Python and JavaScript, and my goal is to become a software engineer building AI-driven tools that people use every day.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Message_Me-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/muhammad-yahya-ai/)
-[![BioLoom](https://img.shields.io/badge/BioLoom-Open_Site-0E7C74?style=for-the-badge)](https://bioloom.dev)
-
-## Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://bioloom.dev"><img src="assets/bioloom.png" alt="BioLoom home page with its list of tools"></a>
-      <h3><a href="https://bioloom.dev">BioLoom</a></h3>
-      <p>63 free bioinformatics tools for web and Windows, from database search and BLAST to 3D protein structures.</p>
-      <p><code>Svelte</code> <code>TypeScript</code> <code>Python</code> <code>WebAssembly</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <img src="assets/campus-in-one.png" alt="Campus In One study material page">
-      <h3>Campus In One</h3>
-      <p>A study portal for COMSATS students, with past papers, a calendar, a GPA calculator and reviewed uploads.</p>
-      <p><code>Svelte</code> <code>Node.js</code> <code>Express</code> <code>PostgreSQL</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/itzyahya17/ORF-Sorter"><img src="assets/orf-sorter.png" alt="ORF Sorter genome map"></a>
-      <h3><a href="https://github.com/itzyahya17/ORF-Sorter">ORF Sorter</a></h3>
-      <p>Sorts bacterial genes by start codon, with a genome map and 3D protein structures. <a href="https://orf-sorter.pages.dev">Try it</a>.</p>
-      <p><code>Python</code> <code>JavaScript</code> <code>Cloudflare Pages</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/itzyahya17/dynamic-email-hub"><img src="assets/email-hub.png" alt="Dynamic Email Hub form"></a>
-      <h3><a href="https://github.com/itzyahya17/dynamic-email-hub">Dynamic Email Hub</a></h3>
-      <p>Turns one template into a ready, personalised email draft for each university. <a href="https://itzyahya17.github.io/dynamic-email-hub/">Try it</a>.</p>
-      <p><code>JavaScript</code> <code>HTML</code> <code>CSS</code></p>
-    </td>
-  </tr>
-</table>
-
-The code for BioLoom and Campus In One is private.
-
-## More Work
-
-- **Loan Default Prediction:** Raised ROC AUC from 0.669 to 0.766 in the GCI World 2026 competition, a University of Tokyo program (Python, LightGBM, CatBoost)
-- **Customer Churn Prediction:** Studied about 100,000 telecom customers to find who was likely to leave, for the GCI World 2026 final assignment
-- **[Space Invaders](https://github.com/itzyahya17/SpaceInvaders):** A 2D space shooter with 5 levels, built with Python and Pygame
-- **[Education Hub](https://github.com/itzyahya17/EducationHub):** Revision notes for two first-semester courses
-
-## Tools I Use
-
-**Languages:** Python, JavaScript, TypeScript, Java, C++, SQL, HTML, CSS  
-**Web:** Svelte, Node.js, Express, PostgreSQL, Supabase, Vercel, Cloudflare Pages  
-**Machine learning:** LightGBM, CatBoost, Google Colab  
-**Workflow:** Git, GitHub, AI coding tools
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=itzyahya17&layout=compact&theme=github_dark">
+  <img alt="Most used languages" src="https://github-readme-stats.shion.dev/api/top-langs/?username=itzyahya17&layout=compact&theme=default">
+</picture>
