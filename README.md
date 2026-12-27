@@ -1,59 +1,10 @@
-# Hi, I'm Muhammad Yahya 👋
+# Muhammad Yahya
 
-Computer Science student at COMSATS University Islamabad. I build web apps, automations and machine learning projects.
+I'm a Computer Science student at COMSATS University Islamabad. I enjoy building websites, automations and machine learning projects, and I want to become a software engineer who builds AI-driven tools.
 
-<a href="https://www.linkedin.com/in/muhammad-yahya-ai/"><img alt="LinkedIn" src="assets/badges/linkedin.svg" height="28"></a>
+You can find me on [LinkedIn](https://www.linkedin.com/in/muhammad-yahya-ai/).
 
-## 💻 Tech Stack
-
-**Languages**
-
-<p>
-  <img alt="Python" src="assets/badges/python.svg" height="28">
-  <img alt="JavaScript" src="assets/badges/javascript.svg" height="28">
-  <img alt="TypeScript" src="assets/badges/typescript.svg" height="28">
-  <img alt="Java" src="assets/badges/java.svg" height="28">
-  <img alt="C++" src="assets/badges/cpp.svg" height="28">
-  <img alt="SQL" src="assets/badges/sql.svg" height="28">
-  <img alt="HTML" src="assets/badges/html.svg" height="28">
-  <img alt="CSS" src="assets/badges/css.svg" height="28">
-</p>
-
-**Web**
-
-<p>
-  <img alt="Svelte" src="assets/badges/svelte.svg" height="28">
-  <img alt="Node.js" src="assets/badges/nodejs.svg" height="28">
-  <img alt="Express" src="assets/badges/express.svg" height="28">
-  <img alt="WebAssembly" src="assets/badges/webassembly.svg" height="28">
-</p>
-
-**Databases and Hosting**
-
-<p>
-  <img alt="PostgreSQL" src="assets/badges/postgresql.svg" height="28">
-  <img alt="Supabase" src="assets/badges/supabase.svg" height="28">
-  <img alt="Vercel" src="assets/badges/vercel.svg" height="28">
-  <img alt="Cloudflare" src="assets/badges/cloudflare.svg" height="28">
-</p>
-
-**Machine Learning**
-
-<p>
-  <img alt="LightGBM" src="assets/badges/lightgbm.svg" height="28">
-  <img alt="CatBoost" src="assets/badges/catboost.svg" height="28">
-  <img alt="Google Colab" src="assets/badges/google-colab.svg" height="28">
-</p>
-
-**Tools**
-
-<p>
-  <img alt="Git" src="assets/badges/git.svg" height="28">
-  <img alt="GitHub" src="assets/badges/github.svg" height="28">
-  <img alt="Pygame" src="assets/badges/pygame.svg" height="28">
-</p>
-
-## 🚀 Projects
+## Projects
 
 | Project | What It Does | Built With |
 | :-- | :-- | :-- |
@@ -65,9 +16,38 @@ Computer Science student at COMSATS University Islamabad. I build web apps, auto
 | **Loan Default Prediction** | Raised ROC AUC from 0.669 to 0.766 in GCI World 2026 | Python, LightGBM, CatBoost |
 | **Customer Churn Prediction** | Finds which of about 100,000 telecom customers may leave | Python, LightGBM |
 
-## 📊 GitHub Stats
+## Skills
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=itzyahya17&layout=compact&langs_count=4&hide_border=true&theme=github_dark">
-  <img alt="Most used languages in my public repositories" src="https://github-readme-stats.shion.dev/api/top-langs/?username=itzyahya17&layout=compact&langs_count=4&hide_border=true&theme=default">
-</picture>
+**Languages**
+
+<p>
+  <img alt="Python" src="assets/skills/python.svg" width="84">
+  <img alt="JavaScript" src="assets/skills/javascript.svg" width="84">
+  <img alt="TypeScript" src="assets/skills/typescript.svg" width="84">
+  <img alt="Java" src="assets/skills/java.svg" width="84">
+  <img alt="C++" src="assets/skills/cplusplus.svg" width="84">
+  <img alt="HTML" src="assets/skills/html5.svg" width="84">
+  <img alt="CSS" src="assets/skills/css3.svg" width="84">
+</p>
+
+**Web and Databases**
+
+<p>
+  <img alt="Svelte" src="assets/skills/svelte.svg" width="84">
+  <img alt="Node.js" src="assets/skills/nodejs.svg" width="84">
+  <img alt="Express" src="assets/skills/express.svg" width="84">
+  <img alt="PostgreSQL" src="assets/skills/postgresql.svg" width="84">
+  <img alt="Supabase" src="assets/skills/supabase.svg" width="84">
+</p>
+
+**Tools**
+
+<p>
+  <img alt="Git" src="assets/skills/git.svg" width="84">
+  <img alt="GitHub" src="assets/skills/github.svg" width="84">
+  <img alt="Vercel" src="assets/skills/vercel.svg" width="84">
+  <img alt="Cloudflare" src="assets/skills/cloudflare.svg" width="84">
+  <img alt="Colab" src="assets/skills/googlecolab.svg" width="84">
+</p>
+
+For machine learning I use LightGBM and CatBoost, and I made my game with Pygame.
